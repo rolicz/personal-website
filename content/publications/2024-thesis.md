@@ -5,7 +5,7 @@ authors:
   - "Roland Czerny"
 venue: "Master's Thesis"
 links:
-  pdf: "/papers/thesis_24.pdf"
+  pdf: "papers/thesis_24.pdf"
   doi: ""
 cite: |
   @inproceedings{

@@ -9,7 +9,7 @@ authors:
   - "Thomas Zefferer"
 venue: "SECRYPT 2023"
 links:
-  pdf: "/papers/secrypt_23.pdf"
+  pdf: "papers/secrypt_23.pdf"
   doi: "https://doi.org/10.5220/0012091900003555"
 cite: |
   @inproceedings{

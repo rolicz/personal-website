@@ -10,7 +10,7 @@ authors:
   - "Daniel Gruss"
 venue: "USENIX Security 2024"
 links:
-  pdf: "/papers/usenix_24.pdf"
+  pdf: "papers/usenix_24.pdf"
   doi: ""
 cite: |
   @inproceedings{

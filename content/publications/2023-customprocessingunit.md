@@ -9,7 +9,7 @@ authors:
   - "Michael Schwarz"
 venue: "WOOT 2023"
 links:
-  pdf: "/papers/woot23.pdf"
+  pdf: "papers/woot23.pdf"
   doi: "https://doi.org/10.1109/SPW59333.2023.00031"
   code: "https://github.com/pietroborrello/CustomProcessingUnit"
 cite: |

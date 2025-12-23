@@ -11,7 +11,7 @@ authors:
   - "Daniel Gruss"
 venue: "ARES 2025"
 links:
-  pdf: "/papers/ares_25.pdf"
+  pdf: "papers/ares_25.pdf"
   doi: ""
 cite: |
   @inproceedings{

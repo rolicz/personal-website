@@ -9,7 +9,7 @@ authors:
   - "Thomas Zefferer"
 venue: "DG.O 2023"
 links:
-  pdf: "/papers/dgo_23.pdf"
+  pdf: "papers/dgo_23.pdf"
   doi: "https://dl.acm.org/doi/abs/10.1145/3598469.3598562"
 cite: |
   @inproceedings{

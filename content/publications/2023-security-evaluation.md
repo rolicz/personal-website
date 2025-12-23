@@ -11,7 +11,7 @@ authors:
   - "Blaž Podgorelec"
 venue: "DG.O 2023"
 links:
-  pdf: "/papers/dgo_23_2.pdf"
+  pdf: "papers/dgo_23_2.pdf"
   doi: "https://dl.acm.org/doi/abs/10.1145/3598469.3598529"
 cite: |
   @inproceedings{

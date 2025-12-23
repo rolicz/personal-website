@@ -11,7 +11,7 @@ authors:
   - "Daniel Gruss"
 venue: "AsiaCCS 2024"
 links:
-  pdf: "/papers/asiaccs_24.pdf"
+  pdf: "papers/asiaccs_24.pdf"
   doi: "https://dl.acm.org/doi/abs/10.1145/3634737.3656283"
 cite: |
   @inproceedings{
