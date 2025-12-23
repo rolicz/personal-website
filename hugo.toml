@@ -3,6 +3,7 @@ languageCode = "en-us"
 title = "Roland Czerny"
 disableKinds = ["taxonomy", "term", "RSS", "sitemap"] # keep minimal; enable later if you want
 uglyURLs = false
+relativeURLs = false
 
 [params]
   name = "Roland Czerny"
@@ -17,12 +18,12 @@ uglyURLs = false
     { name = "linkedin", url = "https://www.linkedin.com/in/roland-czerny-0821a6290/" },
     { name = "Email", url = "mailto:roland.czerny@tugraz.at" },
     { name = "Scholar", url = "https://scholar.google.com/citations?user=nW2aUNkAAAAJ" },
-    { name = "ORCID", url = "https://orcid.org/0009-0000-9230-0833", icon="/icons/orcid.svg" },
+    { name = "ORCID", url = "https://orcid.org/0009-0000-9230-0833" },
     { name = "GitHub", url = "https://github.com/rolicz" },
     { name = "Mastodon", url = "https://infosec.exchange/@wayna" },
     { name = "X", url = "https://twitter.com/_rolicz" },
   ]
-  
+
 [caches]
   [caches.images]
     dir = ':cacheDir/images'

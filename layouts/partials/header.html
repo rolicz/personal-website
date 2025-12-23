@@ -1,6 +1,6 @@
 <header class="header">
   <div class="header__left">
-    <a class="brand" href="{{ "/" | relURL }}">{{ site.Params.name }}</a>
+    <a class="brand" href="{{ site.Home.RelPermalink }}">{{ site.Params.name }}</a>
 
     <nav class="icons" aria-label="social links">
       {{ range site.Params.social }}

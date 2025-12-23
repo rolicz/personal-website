@@ -11,7 +11,9 @@
 
   <div class="detail-links">
     {{ with .Params.links }}
-      {{ with .pdf }}<a class="btn" href="{{ . }}" target="_blank" rel="noopener">Read paper (PDF)</a>{{ end }}
+      {{ with .pdf }}
+        <a class="btn" href="{{ . | relURL }}" target="_blank" rel="noopener">Read paper (PDF)</a>
+      {{ end }}
       {{ with .doi }}<a class="btn" href="{{ . }}" target="_blank" rel="noopener">DOI</a>{{ end }}
       {{ with .code }}<a class="btn" href="{{ . }}" target="_blank" rel="noopener">Code</a>{{ end }}
     {{ end }}
