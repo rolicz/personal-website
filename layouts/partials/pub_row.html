@@ -1,0 +1,30 @@
+<article class="pub">
+  <div class="pub__meta">
+    <span class="date">{{ .Date.Format "2006-01" }}</span>
+  </div>
+
+  <div class="pub__main">
+    <div class="title">{{ .Title }}</div>
+
+    {{- $me := site.Params.highlightAuthor | default "" -}}
+    {{- $authors := delimit .Params.authors ", " -}}
+    {{- if and $me (in $authors $me) -}}
+      <div class="authors">{{ replace $authors $me (printf `<span class="author-me">%s</span>` $me) | safeHTML }}</div>
+    {{- else -}}
+      <div class="authors">{{ $authors }}</div>
+    {{- end -}}
+
+    <div class="pub__bottom">
+      <div class="venue">{{ with .Params.venue }}{{ . }}{{ end }}</div>
+
+      <div class="links">
+        {{ with .Params.links }}
+          {{ with .pdf }}<a href="{{ . }}" target="_blank" rel="noopener">pdf</a>{{ end }}
+          {{ with .doi }}<a href="{{ . }}" target="_blank" rel="noopener">doi</a>{{ end }}
+          {{ with .code }}<a href="{{ . }}" target="_blank" rel="noopener">code</a>{{ end }}
+        {{ end }}
+        <a href="{{ .RelPermalink }}">more</a>
+      </div>
+    </div>
+  </div>
+</article>

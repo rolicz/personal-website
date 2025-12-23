@@ -1,0 +1,24 @@
+baseURL = "https://example.com/"
+languageCode = "en-us"
+title = "Roland Czerny"
+disableKinds = ["taxonomy", "term", "RSS", "sitemap"] # keep minimal; enable later if you want
+uglyURLs = false
+
+[params]
+  name = "Roland Czerny"
+  highlightAuthor = "Roland Czerny"
+  navRight = [
+    { label = "about", href = "#about" },
+    { label = "publications", href = "#publications" }
+  ]
+
+  # left-side icons (use simple inline svg in template; here we just store urls)
+  social = [
+    { name = "linkedin", url = "https://www.linkedin.com/in/roland-czerny-0821a6290/" },
+    { name = "Email", url = "mailto:roland.czerny@tugraz.at" },
+    { name = "Scholar", url = "https://scholar.google.com/citations?user=nW2aUNkAAAAJ" },
+    { name = "ORCID", url = "https://orcid.org/0009-0000-9230-0833", icon="/icons/orcid.svg" },
+    { name = "GitHub", url = "https://github.com/rolicz" },
+    { name = "Mastodon", url = "https://infosec.exchange/@wayna" },
+    { name = "X", url = "https://twitter.com/_rolicz" },
+  ]

@@ -1,0 +1,30 @@
+{{ define "main" }}
+<section id="about" class="section">
+  <h1 class="h1">about me<span class="accent-dot">.</span></h1>
+
+  <div class="hero">
+    <div class="prose">
+      {{ .Content }}
+    </div>
+
+    <div class="hero__img">
+      <img src="{{ "/img/roland-portrait-square.jpg" | relURL }}" alt="{{ site.Params.name }}" />
+    </div>
+  </div>
+</section>
+
+
+<section id="publications" class="section">
+  <h1 class="h1">publications<span class="accent-dot">.</span></h1>
+  {{ $pubs := (where site.RegularPages "Section" "publications").ByDate.Reverse }}
+
+  {{ range ($pubs.GroupByDate "2006") }}
+    <h3 class="year">{{ .Key }}</h3>
+    <div class="pubs">
+      {{ range .Pages }}
+        {{ partial "pub_row.html" . }}
+      {{ end }}
+    </div>
+  {{ end }}
+</section>
+{{ end }}

@@ -1,0 +1,29 @@
+{{ define "main" }}
+<article class="section">
+  <a class="back" href="{{ "/" | relURL }}#publications">← back</a>
+
+  <h1 class="h1">{{ .Title }}</h1>
+
+  <div class="pubdetail-meta">
+    <div class="muted">{{ .Date.Format "2006-01-02" }}{{ with .Params.venue }} · {{ . }}{{ end }}</div>
+    <div class="authors">{{ delimit .Params.authors ", " }}</div>
+  </div>
+
+  <div class="detail-links">
+    {{ with .Params.links }}
+      {{ with .pdf }}<a class="btn" href="{{ . }}" target="_blank" rel="noopener">Read paper (PDF)</a>{{ end }}
+      {{ with .doi }}<a class="btn" href="{{ . }}" target="_blank" rel="noopener">DOI</a>{{ end }}
+      {{ with .code }}<a class="btn" href="{{ . }}" target="_blank" rel="noopener">Code</a>{{ end }}
+    {{ end }}
+  </div>
+
+  <h2 class="h2">Abstract</h2>
+  <div class="abstract-box">
+    {{ .Content }}
+  </div>
+
+  <h2 class="h2">Cite</h2>
+  <pre class="cite" id="cite">{{ .Params.cite }}</pre>
+  <button class="btn" data-copy="#cite">Copy BibTeX</button>
+</article>
+{{ end }}

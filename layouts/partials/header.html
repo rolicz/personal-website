@@ -1,0 +1,19 @@
+<header class="header">
+  <div class="header__left">
+    <a class="brand" href="{{ "/" | relURL }}">{{ site.Params.name }}</a>
+
+    <nav class="icons" aria-label="social links">
+      {{ range site.Params.social }}
+        <a class="icon" href="{{ .url }}" rel="me noopener" target="_blank" aria-label="{{ .name }}">
+          {{ partial "icon.html" .name }}
+        </a>
+      {{ end }}
+    </nav>
+  </div>
+
+  <nav class="header__right" aria-label="page navigation">
+    {{ range site.Params.navRight }}
+      <a class="navlink" href="{{ .href }}">{{ .label }}</a>
+    {{ end }}
+  </nav>
+</header>
