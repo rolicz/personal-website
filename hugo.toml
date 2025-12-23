@@ -22,3 +22,7 @@ uglyURLs = false
     { name = "Mastodon", url = "https://infosec.exchange/@wayna" },
     { name = "X", url = "https://twitter.com/_rolicz" },
   ]
+  
+[caches]
+  [caches.images]
+    dir = ':cacheDir/images'
