@@ -4,6 +4,7 @@ date: 2024-06-27
 authors:
   - "Roland Czerny"
 venue: "Master's Thesis"
+institution: "Graz University of Technology"
 links:
   pdf: "papers/thesis_24.pdf"
   doi: ""

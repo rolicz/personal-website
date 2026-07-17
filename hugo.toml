@@ -1,4 +1,4 @@
-baseURL = "https://example.com/"
+baseURL = "https://www.rolandczerny.com/"
 languageCode = "en-us"
 title = "Roland Czerny"
 disableKinds = ["taxonomy", "term", "RSS", "sitemap"] # keep minimal; enable later if you want
