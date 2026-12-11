@@ -20,6 +20,14 @@
   font-style: normal;
   font-display: swap;
 }
+/* Lexend (variable, 100-900): long-form prose, i.e. abstracts */
+@font-face{
+  font-family: "Lexend";
+  src: url("fonts/Lexend-Variable.woff2") format("woff2");
+  font-weight: 100 900;
+  font-style: normal;
+  font-display: swap;
+}
 
 /* ---------- Design tokens ---------- */
 :root{
@@ -35,6 +43,7 @@
   --font-mono: "Fira Code", ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", "Courier New", monospace;
   --lh: 1.55;
   --font-sans: ui-sans-serif, system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, "Apple Color Emoji", "Segoe UI Emoji";
+  --font-prose: "Lexend", var(--font-sans);
 
   /* Layout + sizing (rem-based so it scales with font-size) */
   --wrap: 62rem;
@@ -282,6 +291,10 @@ a:hover{
   padding: 1rem 2rem; /* top/bottom, left/right */
 
   margin-top: 0.25rem;
+
+  font-family: var(--font-prose);
+  font-weight: 350;   /* between Light and Regular: matches Fira Code's stroke weight on the dark background */
+  line-height: 1.7;   /* proportional text fits more characters per line, so give lines more air */
 
   text-align: justify;
   text-justify: inter-word;
