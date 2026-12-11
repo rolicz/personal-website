@@ -1,6 +1,6 @@
 ---
 title: "Island+Reload: Cache Attacks across Core Types on Hybrid Intel Processors"
-date: 2027-02-03
+date: 2027-01-25
 publishDate: 2026-12-11
 authors:
   - "Roland Czerny"
